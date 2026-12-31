@@ -11,6 +11,7 @@ Aucun texte n'est encore publié, parce qu'aucun n'est validé.
 | `donnees/wakana-haqqan/correspondance.csv` | Place des 304 demi-vers dans les deux PDF |
 | `donnees/wakana-haqqan/variantes.csv` | Différences relevées entre les PDF |
 | `donnees/wakana-haqqan/imprime-remarques.csv` | Les points du texte à trancher |
+| `donnees/tuhfatou/` | Les mêmes fichiers pour Tuhfatou, 116 demi-vers |
 | `donnees/alphabet.csv` | Nom et son de chaque caractère |
 | `donnees/signes-xnsh14.csv` | Les signes du PDF imprimé et la lettre de chacun |
 
@@ -21,6 +22,7 @@ Avec les PDF dans `sources/`, `outils/controler.py` écrit aussi :
 | Fichier | Contenu |
 |---|---|
 | `donnees/wakana-haqqan/imprime.txt` | Texte de l'imprimé. **Brouillon, à ne pas publier** |
+| `donnees/tuhfatou/imprime.txt` | Même chose pour Tuhfatou. **Brouillon, à ne pas publier** |
 | `donnees/wakana-haqqan/imprime-lettres.csv` | Les 5 671 lettres : forme, signes, place dans la page |
 
 ## Prévu pour la version 1.0

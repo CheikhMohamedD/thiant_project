@@ -27,6 +27,20 @@ def verifier_empreinte(chemin, attendue):
         sys.exit(f"Empreinte différente : {chemin.name} n'est pas le PDF attendu")
 
 
+def fichiers_du_temoin(temoin):
+    """(fichier, empreinte) : un seul PDF, ou une photo par page."""
+    if "photos" in temoin:
+        return [(f"{temoin['dossier']}/{p['fichier']}", p["sha256"]) for p in temoin["photos"]]
+    return [(temoin["fichier"], temoin["sha256"])]
+
+
+def empreinte_du_temoin(temoin):
+    """Une seule empreinte par témoin. Pour des photos : celle de la liste de leurs empreintes, dans l'ordre des pages."""
+    if "photos" in temoin:
+        return hashlib.sha256("\n".join(p["sha256"] for p in temoin["photos"]).encode()).hexdigest()
+    return temoin["sha256"]
+
+
 def pages_en_images(pdf, dossier, premiere, derniere):
     """Convertit les pages utiles, quatre à la fois. Une page déjà faite est gardée."""
     dossier.mkdir(parents=True, exist_ok=True)
@@ -68,17 +82,26 @@ def lignes(image, seuil, colonnes, lissage, pas):
 REGLAGES = {
     "calligraphie": dict(seuil=90, colonnes=[(0.05, 0.95)], lissage=0.02, pas=0.06),
     "imprime": dict(seuil=128, colonnes=[(0.08, 0.46), (0.54, 0.92)], lissage=0.012, pas=0.035),
+    "livret": dict(seuil=120, colonnes=[(0.03, 0.97)], lissage=0.03, pas=0.08),
 }
+# Ce que montre chaque image, autour de la ligne : au-dessus et au-dessous, en part de la hauteur de la page.
+AUTOUR = {"calligraphie": (0.066, 0.05), "imprime": (0.034, 0.024), "livret": (0.08, 0.056)}
 
 
 def vers(temoin, nom, dossier):
     """(page, ligne, y, image) de chaque ligne de vers du témoin, dans l'ordre."""
     debut, fin = temoin["premier_vers"], temoin["dernier_vers"]
-    pages = pages_en_images(RACINE / temoin["fichier"], dossier, debut["page"], fin["page"])
+    if "photos" in temoin:
+        from redresser import pages_redressees  # qui se sert lui-même de ce fichier
+        pages = pages_redressees(temoin, dossier)
+    else:
+        pages = pages_en_images(RACINE / temoin["fichier"], dossier, debut["page"], fin["page"])
+    haut, bas = temoin.get("zone", (0, 1))  # sans le titre courant ni le pied de page
     sortie = []
     for numero in range(debut["page"], fin["page"] + 1):
-        image = Image.open(pages[numero]).convert("L")
-        ys = lignes(image, **REGLAGES[nom])
+        image = Image.open(pages[numero])
+        gris = image.getchannel("G") if image.mode == "RGB" else image  # dans le vert, l'encre rouge est aussi sombre que la noire
+        ys = [y for y in lignes(gris, **REGLAGES[nom]) if haut * image.height < y < bas * image.height]
         premiere = 1
         if numero == debut["page"]:
             ys = [y for y in ys if y > debut["y_min"] * image.height]
@@ -92,7 +115,8 @@ def vers(temoin, nom, dossier):
     return sortie
 
 
-def decouper(image, y, haut, bas, gauche, droite, chemin, largeur):
+def decouper(image, y, nom, gauche, droite, chemin, largeur):
+    haut, bas = AUTOUR[nom]
     h, l = image.height, image.width
     zone = image.crop((int(gauche * l), max(0, int(y - haut * h)), int(droite * l), min(h, int(y + bas * h))))
     zone.resize((largeur, round(zone.height * largeur / zone.width)), Image.LANCZOS).save(chemin, quality=70)
@@ -103,10 +127,12 @@ def main(identifiant):
     khassida = json.loads((dossier / "khassida.json").read_text())
     temoins = khassida["temoins"]
     for temoin in temoins.values():
-        verifier_empreinte(RACINE / temoin["fichier"], temoin["sha256"])
+        for fichier, empreinte in fichiers_du_temoin(temoin):
+            verifier_empreinte(RACINE / fichier, empreinte)
 
     pages = RACINE / ".pages" / identifiant
-    calligraphie = vers(temoins["calligraphie"], "calligraphie", pages / "calligraphie")
+    main_ecrite = "livret" if "photos" in temoins["calligraphie"] else "calligraphie"
+    calligraphie = vers(temoins["calligraphie"], main_ecrite, pages / "calligraphie")
     imprime = vers(temoins["imprime"], "imprime", pages / "imprime")
     attendus = khassida["beuyits"]
     if len(calligraphie) != 2 * attendus or len(imprime) != attendus:
@@ -127,9 +153,9 @@ def main(identifiant):
             table.writerow([beuyit, hemistiche, page, ligne, i_page, i_ligne,
                             "droite" if hemistiche == 1 else "gauche"])
             nom = f"{beuyit:03d}-{hemistiche}"
-            decouper(image, y, 0.066, 0.05, 0.0, 1.0, vignettes / f"{nom}-c.webp", 760)
+            decouper(image, y, main_ecrite, 0.0, 1.0, vignettes / f"{nom}-c.webp", 760)
             gauche, droite = (0.5, 0.95) if hemistiche == 1 else (0.05, 0.5)
-            decouper(i_image, i_y, 0.034, 0.024, gauche, droite, vignettes / f"{nom}-i.webp", 560)
+            decouper(i_image, i_y, "imprime", gauche, droite, vignettes / f"{nom}-i.webp", 560)
     print(f"{identifiant} : {attendus} beuyits, {len(calligraphie)} demi-vers reliés")
 
 

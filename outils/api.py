@@ -10,7 +10,7 @@ import json
 import sys
 from collections import defaultdict
 
-from correspondance import RACINE
+from correspondance import RACINE, empreinte_du_temoin
 
 SORTIE = RACINE / "api" / "v1"
 STATUTS = ("ABSENT", "BROUILLON", "A_VALIDER", "VALIDE")
@@ -50,7 +50,7 @@ def khassida(dossier):
     resume = {c: fiche[c] for c in ("id", "titre", "titre_statut", "titre_arabe", "textes")}
     return resume | {
         "validations": fiche.get("validations", {}),
-        "temoins": {nom: {c: t[c] for c in ("nature", "pages", "sha256")} for nom, t in fiche["temoins"].items()},
+        "temoins": {nom: {"nature": t["nature"], "pages": t["pages"], "sha256": empreinte_du_temoin(t)} for nom, t in fiche["temoins"].items()},
         "beuyits": [{"numero": n, "hemistiches": h} for n, h in sorted(beuyits.items())],
     }
 

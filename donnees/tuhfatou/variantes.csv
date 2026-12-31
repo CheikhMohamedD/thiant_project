@@ -1,0 +1,12 @@
+beuyit,hemistiche,mot,constat,statut
+2,2,3,la calligraphie n'écrit pas d'alif entre le waw et le lam ; l'imprimé en a un,A_VALIDER
+18,2,2,la calligraphie met une madda sur la dernière lettre ; l'imprimé n'en a pas,A_VALIDER
+21,2,3,la calligraphie met un soukoun sur la dernière lettre ; l'imprimé n'en a pas,A_VALIDER
+28,1,1,"la calligraphie met deux voyelles sur la dernière lettre, une fatha et une kasra, et l'explique par une note en bas de page ; l'imprimé n'a que la kasra",A_VALIDER
+30,2,1,"la calligraphie écrit un soukoun sur le lam et une hamza avec kasra sous l'alif ; l'imprimé n'a que la kasra",A_VALIDER
+34,1,2,la calligraphie écrit le waw sans hamza ; l'imprimé met une hamza et un soukoun,A_VALIDER
+34,2,3,la calligraphie met une madda sur la dernière lettre ; l'imprimé n'en a pas,A_VALIDER
+41,2,4,la calligraphie met une madda sur la dernière lettre ; l'imprimé n'en a pas,A_VALIDER
+46,2,3,la calligraphie met un soukoun sur la deuxième lettre ; l'imprimé n'en a pas,A_VALIDER
+47,2,3,la calligraphie met un soukoun sur la deuxième lettre ; l'imprimé n'en a pas,A_VALIDER
+49,1,4,la calligraphie ajoute un alif avec soukoun à la fin du mot ; l'imprimé ne l'a pas,A_VALIDER

@@ -376,6 +376,14 @@
    "nom": "petit ya",
    "son": "i long",
    "calligraphie": null
+  },
+  {
+   "type": "signe",
+   "caractere": "ۢ",
+   "unicode": "U+06E2",
+   "nom": "petit mim",
+   "son": "le noun se prononce m",
+   "calligraphie": "sur un noun final, devant un ba"
   }
  ]
 }

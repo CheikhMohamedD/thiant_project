@@ -10,6 +10,14 @@ curl https://raw.githubusercontent.com/CheikhMohamedD/thiant_project/main/api/v1
 {
  "khassidas": [
   {
+   "id": "tuhfatou",
+   "titre": "Tuhfatou",
+   "titre_statut": "A_VALIDER",
+   "beuyits": 58,
+   "textes": { "calligraphie": "ABSENT", "imprime": "BROUILLON" },
+   "adresse": "khassidas/tuhfatou.json"
+  },
+  {
    "id": "wakana-haqqan",
    "titre": "Wakaana haqan haleyna",
    "titre_statut": "A_VALIDER",
@@ -30,6 +38,8 @@ Les adresses partent de `https://raw.githubusercontent.com/CheikhMohamedD/thiant
 | `khassidas.json` | Les khassidas décrites, et le statut de leurs textes |
 | `khassidas/{id}.json` | La fiche, puis chaque demi-vers : sa page et sa ligne dans chaque PDF, et son texte s'il est validé |
 | `caracteres.json` | Chaque lettre et chaque signe : nom, son, remarque sur la calligraphie |
+
+Le `sha256` d'une copie photographiée est l'empreinte de la liste des empreintes de ses photos, une par ligne, dans l'ordre des pages.
 
 Aucun texte n'est encore validé : le champ `textes` de chaque demi-vers est donc vide.
 

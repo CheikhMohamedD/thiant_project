@@ -1,0 +1,334 @@
+{
+  "id": "tuhfatou",
+  "titre": "Tuhfatou",
+  "titre_statut": "A_VALIDER",
+  "titre_arabe": null,
+  "beuyits": 58,
+  "hemistiches_par_beuyit": 2,
+  "textes": {
+    "calligraphie": "ABSENT",
+    "imprime": "BROUILLON"
+  },
+  "metre": "rajaz",
+  "metre_statut": "A_VALIDER",
+  "temoins": {
+    "calligraphie": {
+      "dossier": "sources/tuhfatou-calligraphie",
+      "photos": [
+        {
+          "page": 1,
+          "fichier": "p01.jpg",
+          "sha256": "ed701dedf4303235dd1fc4b5b25b1357868f6d35c2ea74650404b3707caad858",
+          "cadre": [
+            [
+              78,
+              168
+            ],
+            [
+              1022,
+              160
+            ],
+            [
+              1058,
+              1697
+            ],
+            [
+              88,
+              1705
+            ]
+          ]
+        },
+        {
+          "page": 2,
+          "fichier": "p02.jpg",
+          "sha256": "346bb2a8898594466cf6796d142d1a720598c0aa659c48ede18074ebcc9fa170",
+          "cadre": [
+            [
+              115,
+              222
+            ],
+            [
+              1022,
+              290
+            ],
+            [
+              1006,
+              1765
+            ],
+            [
+              42,
+              1790
+            ]
+          ]
+        },
+        {
+          "page": 3,
+          "fichier": "p03.jpg",
+          "sha256": "b472e360c0a80310051e376fc64f58ccda129d589aa2f7bf72190c954ff8d5ae",
+          "cadre": [
+            [
+              95,
+              295
+            ],
+            [
+              1033,
+              297
+            ],
+            [
+              1033,
+              1785
+            ],
+            [
+              95,
+              1785
+            ]
+          ]
+        },
+        {
+          "page": 4,
+          "fichier": "p04.jpg",
+          "sha256": "c6ea1e6a11bef9008e4f089ffff4412dd5bb878c410d8249f586b7b7d895bc9a",
+          "cadre": [
+            [
+              100,
+              217
+            ],
+            [
+              1013,
+              270
+            ],
+            [
+              1002,
+              1710
+            ],
+            [
+              80,
+              1755
+            ]
+          ]
+        },
+        {
+          "page": 5,
+          "fichier": "p05.jpg",
+          "sha256": "8cd8e463f175fcf8b61881a1f7a26496b583d501979946709e4bffa7d7d4f451",
+          "cadre": [
+            [
+              97,
+              215
+            ],
+            [
+              1020,
+              203
+            ],
+            [
+              1030,
+              1707
+            ],
+            [
+              72,
+              1693
+            ]
+          ]
+        },
+        {
+          "page": 6,
+          "fichier": "p06.jpg",
+          "sha256": "0337ae83d6fc6f04cbaa61402d61dec0fd458ed6d023f11913548adfdbfe9ba5",
+          "cadre": [
+            [
+              115,
+              175
+            ],
+            [
+              1050,
+              195
+            ],
+            [
+              1027,
+              1675
+            ],
+            [
+              100,
+              1730
+            ]
+          ]
+        },
+        {
+          "page": 7,
+          "fichier": "p07.jpg",
+          "sha256": "b9163c999de5c4e6bdf283bf321b8be87c6772713061bf604e6a22587248e257",
+          "cadre": [
+            [
+              93,
+              225
+            ],
+            [
+              1013,
+              205
+            ],
+            [
+              1005,
+              1715
+            ],
+            [
+              68,
+              1697
+            ]
+          ]
+        },
+        {
+          "page": 8,
+          "fichier": "p08.jpg",
+          "sha256": "55c2e60384cca1181e53841ea60db99c81b8cfd7cbb0668f5679a7b31123c5b7",
+          "cadre": [
+            [
+              65,
+              283
+            ],
+            [
+              993,
+              320
+            ],
+            [
+              975,
+              1750
+            ],
+            [
+              72,
+              1790
+            ]
+          ]
+        },
+        {
+          "page": 9,
+          "fichier": "p09.jpg",
+          "sha256": "56b7c1b5c74a4d6cbc886266d6984019d076d8e5f7ac70912017f728928ee3f8",
+          "cadre": [
+            [
+              122,
+              283
+            ],
+            [
+              1013,
+              287
+            ],
+            [
+              993,
+              1737
+            ],
+            [
+              100,
+              1708
+            ]
+          ]
+        },
+        {
+          "page": 10,
+          "fichier": "p10.jpg",
+          "sha256": "31d36bb926e340b1b8de32d3bc666087919f88176846e0e94cc4c2d4aeb7dd45",
+          "cadre": [
+            [
+              90,
+              270
+            ],
+            [
+              1025,
+              315
+            ],
+            [
+              1028,
+              1800
+            ],
+            [
+              75,
+              1820
+            ]
+          ]
+        },
+        {
+          "page": 11,
+          "fichier": "p11.jpg",
+          "sha256": "6d9421a2a2e389dda2adc954762eff9ac6f7b59d3bde5a888f2ae386053ac66a",
+          "cadre": [
+            [
+              117,
+              235
+            ],
+            [
+              1050,
+              238
+            ],
+            [
+              1047,
+              1760
+            ],
+            [
+              98,
+              1740
+            ]
+          ]
+        },
+        {
+          "page": 12,
+          "fichier": "p12.jpg",
+          "sha256": "eaf519cf6c6e10ba7ff2a8951ef3a86444966c80376998d8848aebde7ed17a6d",
+          "cadre": [
+            [
+              97,
+              263
+            ],
+            [
+              1042,
+              312
+            ],
+            [
+              1030,
+              1790
+            ],
+            [
+              83,
+              1838
+            ]
+          ]
+        }
+      ],
+      "pages": 12,
+      "nature": "photos d'un livret imprimé",
+      "premier_vers": {
+        "page": 1,
+        "ligne": 5,
+        "y_min": 0.38
+      },
+      "dernier_vers": {
+        "page": 12,
+        "ligne": 10,
+        "y_max": 1
+      },
+      "zone": [
+        0,
+        0.95
+      ]
+    },
+    "imprime": {
+      "fichier": "sources/tuhfatou-imprime.pdf",
+      "sha256": "8b46b41f4387ec264b4f097e32bbb1da0fa4280207b04c6274896e34ebdc48b5",
+      "pages": 7,
+      "nature": "texte avec table Unicode",
+      "premier_vers": {
+        "page": 3,
+        "ligne": 5,
+        "y_min": 0.45
+      },
+      "dernier_vers": {
+        "page": 7,
+        "ligne": 4,
+        "y_max": 0.34
+      },
+      "zone": [
+        0.13,
+        0.89
+      ],
+      "police": "Scheherazade"
+    }
+  }
+}

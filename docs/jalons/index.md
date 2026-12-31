@@ -10,6 +10,9 @@ Un jalon est une étape finie, avec sa preuve. Chacun a sa page : ce qui a été
 | [J1 : Correspondance des lignes](J1-correspondance-des-lignes.md) | fait, à relire | 152 beuyits des deux côtés, 304 demi-vers reliés sans lecture automatique. |
 | [J2 : Texte de l'imprimé](J2-texte-de-l-imprime.md) | fait, à relire | 304 demi-vers en brouillon, 5 671 lettres identifiées avec leur position, sans lecture automatique. |
 | [J8 : API ouverte](J8-api-ouverte.md) | commencé | Dépôt public, trois adresses lisibles sans clé. Aucun texte servi, car aucun n'est validé. |
+| [J11 : Tuhfatou, deuxième khassida](J11-tuhfatou.md) | fait, à relire | 58 beuyits reliés entre des photos de livret et un PDF imprimé, 116 demi-vers en brouillon, 11 différences à trancher. |
+| [J12 : Essai de police](J12-essai-de-police.md) | essai, à relire | Un beuyit vectorisé, découpé en lettres et retapé au clavier. Ce seul beuyit donne la moitié des lettres du poème. |
+| [J13 : Huit beuyits dans une police](J13-huit-beuyits.md) | essai, à relire | Les beuyits 1 à 8 découpés et retapés. Avec eux, 91 % des lettres du poème s'écrivent. |
 
 ## Proposés pour la suite
 
@@ -28,7 +31,7 @@ Chaque jalon a sa [tâche sur GitHub](https://github.com/CheikhMohamedD/thiant_p
 
 Le J10 est le vrai but : chaque PDF relu sert à mieux lire le suivant.
 
-La police tirée de cette écriture vient après le J5, à partir des formes trouvées.
+La police complète vient après le J5, à partir des formes trouvées. Le [J12](J12-essai-de-police.md) et le [J13](J13-huit-beuyits.md) en montrent un essai.
 
 ## Écrire un jalon
 

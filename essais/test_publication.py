@@ -57,7 +57,10 @@ class Depot(Dossier):
         self.fiche("BROUILLON")
         (self.racine / "note.md").write_text("ecrire a quelqu.un" + "@" + "exemple.org")
         (self.racine / "reglage.txt").write_text("THIANT_API_" + "KEY=abcdef123456")
-        fichiers = ["donnees/essai/imprime.txt", "sources/essai.pdf", "docs/images/page.webp", "note.md", "reglage.txt"]
+        (self.essai / "essais").mkdir()
+        (self.essai / "essais" / "lecture-001.json").write_text("{}")
+        fichiers = ["donnees/essai/imprime.txt", "sources/essai.pdf", "docs/images/page.webp", "note.md", "reglage.txt",
+                    "docs/police.ttf", "donnees/essai/essais/lecture-001.json"]
         self.assertEqual(len(depot.problemes(fichiers, self.racine)), len(fichiers))
 
     def test_accepte_un_texte_valide(self):

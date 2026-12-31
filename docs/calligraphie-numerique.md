@@ -20,7 +20,7 @@ Rien n'est dessiné à la main ni généré : le contour suit l'encre. Le tracé
 
 | Couche | Ce qu'elle apporte | État |
 |---|---|---|
-| Le trait | Les contours de chaque lettre, point et voyelle, à leur place exacte | essai sur un demi-vers |
+| Le trait | Les contours de chaque lettre, point et voyelle, à leur place exacte | essai sur huit beuyits |
 | Le caractère | Quelle lettre, quelle place dans le mot, quelle voyelle, comment elle se lit | fait pour l'imprimé, voir le [tableau](caracteres.md) |
 | Le sens | Le mot, sa racine, sa traduction | attend une source validée |
 
@@ -34,6 +34,8 @@ Le lien entre les couches est la lettre. Le texte dit déjà quelles lettres att
 4. **Comparer** la page reconstruite à la photo, et publier l'écart mesuré.
 5. **Tirer une police** des formes trouvées, pour écrire d'autres textes dans cette main. C'est une étape à part : une police imite, le tracé conserve.
 
+L'essai complet, de la photo au clavier, existe pour huit beuyits : [Écrire avec la calligraphie](ecrire.md).
+
 ## La limite : la photo
 
 Les pages font environ 720 pixels sur 990. Un demi-vers tient dans 94 pixels de haut. C'est assez pour lire, mais les bords fins de la plume sont déjà perdus dans l'image.
@@ -42,4 +44,4 @@ Le tracé peut être fidèle à cette photo, pas à l'encre d'origine. Une numé
 
 ## Le sens
 
-Une traduction ne s'écrit pas ici de mémoire et ne vient pas d'une traduction automatique. Chaque mot traduit aura sa source et le nom de la personne qui l'a validé. En attendant, l'emplacement reste vide.
+Une traduction ne s'écrit pas ici de mémoire et ne vient pas d'une traduction automatique. Chaque mot traduit aura sa source et le nom de la personne qui l'a validé. En attendant, l'emplacement reste vide. Seul l'[essai de police](jalons/J13-huit-beuyits.md) porte une traduction de travail, marquée non validée et gardée hors du dépôt.

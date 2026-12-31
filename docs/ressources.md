@@ -13,6 +13,7 @@
 
 ## Ailleurs
 
+- [Scheherazade New](https://software.sil.org/scheherazade/), [Ruwudu](https://software.sil.org/ruwudu/) et [Alkalami](https://software.sil.org/alkalami/) : polices arabes libres, comparées au livret
 - [Documentation de Tanzil](https://tanzil.net/docs/home) : le modèle suivi ici
 - [Types de texte de Tanzil](https://tanzil.net/docs/quran_text_types)
 - [Licence du texte de Tanzil](https://tanzil.net/docs/text_license)
