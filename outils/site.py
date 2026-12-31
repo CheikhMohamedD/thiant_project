@@ -6,7 +6,6 @@ Sans les PDF, le site se fabrique sans leurs images et sans le texte non validé
 """
 import csv
 import html
-import json
 import re
 import shutil
 import sys
@@ -21,8 +20,6 @@ from verifier import lire_texte
 NOM = "ThiAnt Project"
 DOCS, SITE = RACINE / "docs", RACINE / "site"
 KHASSIDA = "wakana-haqqan"
-RESERVE = ("Les images des PDF et le texte non validé ne sont pas publiés. Cette page est complète sur un ordinateur "
-           "qui a les PDF.")
 
 # La colonne de gauche. Les autres pages se trouvent par « Toutes les pages ».
 MENU = {
@@ -66,7 +63,7 @@ b.onclick = () => b.setAttribute("aria-expanded", m.classList.toggle("ouvert"));
 
 
 def lire(chemin):
-    md = markdown.Markdown(extensions=["tables", "toc", "meta", "fenced_code", "sane_lists"],
+    md = markdown.Markdown(extensions=["tables", "toc", "fenced_code", "sane_lists"],
                            extension_configs={"toc": {"toc_depth": "2"}})
     contenu = md.convert(chemin.read_text())
     titre = re.search(r"<h1[^>]*>(.*?)</h1>", contenu)
@@ -75,21 +72,7 @@ def lire(chemin):
         "titre": re.sub("<.*?>", "", titre[1]) if titre else sys.exit(f"Titre absent : {chemin}"),
         "contenu": contenu,
         "sections": md.toc_tokens,
-        "meta": {cle: " ".join(v) for cle, v in md.Meta.items()},
     }
-
-
-def rang(chemin):
-    """J2 avant J10."""
-    return [int(n) if n.isdigit() else n for n in re.split(r"(\d+)", str(chemin))]
-
-
-def tableau_jalons(pages, racine):
-    lignes = "".join(
-        f'<tr><td><a href="{racine}{p["nom"]}.html">{p["titre"]}</a></td>'
-        f'<td>{p["meta"]["statut"]}</td><td class="date">{p["meta"]["date"]}</td><td>{p["meta"]["resume"]}</td></tr>'
-        for p in pages if re.match(r"jalons/J\d", p["nom"]))
-    return f"<table><thead><tr><th>Jalon</th><th>État</th><th>Date</th><th>Résultat</th></tr></thead><tbody>{lignes}</tbody></table>"
 
 
 def liste_pages(pages):
@@ -97,15 +80,12 @@ def liste_pages(pages):
     return "<ul>" + "".join(f'<li><a href="{p["nom"]}.html">{p["titre"]}</a></li>' for p in triees) + "</ul>"
 
 
-def page_comparer_sans_images(fiche, vers):
+def places(vers):
     rangees = "".join(
         f'<tr id="b{un["beuyit"]}"><th scope="row">{un["beuyit"]}</th><td>p. {un["calligraphie_page"]}, l. {un["calligraphie_ligne"]} '
         f'et {deux["calligraphie_ligne"]}</td><td>p. {un["imprime_page"]}, l. {un["imprime_ligne"]}</td></tr>'
         for un, deux in zip(vers[::2], vers[1::2]))
-    contenu = (f'<h1>Comparer les deux écritures</h1><p>{html.escape(fiche["titre"])}, {fiche["beuyits"]} beuyits. '
-               f'La place de chaque vers dans les deux PDF.</p><p class="alerte">{RESERVE}</p>'
-               f"<table><thead><tr><th>Beuyit</th><th>Calligraphie</th><th>Imprimé</th></tr></thead><tbody>{rangees}</tbody></table>")
-    return {"nom": "comparer", "titre": "Comparer les deux écritures", "contenu": contenu, "sections": [], "meta": {}}
+    return f"<table><thead><tr><th>Beuyit</th><th>Calligraphie</th><th>Imprimé</th></tr></thead><tbody>{rangees}</tbody></table>"
 
 
 def image_locale(trouve):
@@ -116,12 +96,12 @@ def image_locale(trouve):
     return "–"
 
 
-def page_comparer():
+def comparer():
+    """Les images et le brouillon côte à côte, ou seulement la place des vers sans les PDF."""
     dossier = RACINE / "donnees" / KHASSIDA
-    fiche = json.loads((dossier / "khassida.json").read_text())
     vers = list(csv.DictReader(open(dossier / "correspondance.csv")))
     if not (SITE / "vignettes" / KHASSIDA).exists() or not (dossier / "imprime.txt").exists():
-        return page_comparer_sans_images(fiche, vers)
+        return places(vers)
     texte = lire_texte(dossier)
     notes = {(v["beuyit"], v["hemistiche"]): "Un mot diffère entre les deux." for v in csv.DictReader(open(dossier / "variantes.csv"))}
     notes |= {(r["beuyit"], r["hemistiche"]): r["constat"] for r in csv.DictReader(open(dossier / "imprime-remarques.csv"))}
@@ -147,20 +127,18 @@ def page_comparer():
             f'l. {un["imprime_ligne"]}</small></h3><div class="moities">{moities}</div></section>')
 
     acces = " ".join(f'<a href="#b{n}">{page}</a>' for page, n in premiers.items())
-    contenu = (
-        "<h1>Comparer les deux écritures</h1>"
-        f'<p>{html.escape(fiche["titre"])}, {fiche["beuyits"]} beuyits. Pour chaque demi-vers : la calligraphie, '
-        "l'imprimé, puis le texte numérique. Le premier demi-vers est à droite ; sur téléphone, il est en haut.</p>"
+    return (
+        "<p>Pour chaque demi-vers : la calligraphie, l'imprimé, puis le texte numérique. "
+        "Le premier demi-vers est à droite ; sur téléphone, il est en haut.</p>"
         '<p class="alerte"><b>Texte brouillon, non validé.</b> Il est décodé du PDF imprimé, pas de la calligraphie. '
         "Personne de compétent ne l'a encore relu : ne pas le copier ni le publier.</p>"
         f'<p class="acces"><b>Page de la calligraphie :</b> {acces}</p>' + "".join(blocs))
-    return {"nom": "comparer", "titre": "Comparer les deux écritures", "contenu": contenu, "sections": [], "meta": {}}
 
 
-def fabriquer(page, pages, lettres, signes):
+def fabriquer(page, blocs):
     racine = "../" * page["nom"].count("/")
     contenu = page["contenu"]
-    for marque, bloc in (("jalons", tableau_jalons(pages, racine)), ("pages", liste_pages(pages)), ("lettres", lettres), ("signes", signes)):
+    for marque, bloc in blocs.items():
         contenu = contenu.replace(f"<!-- {marque} -->", bloc)
     contenu = re.sub(r"<!-- image (\S+) : (.*?) -->", image_locale, contenu)
     contenu = re.sub(r'href="(?!https?:)([^"#]+)\.md(#[^"]*)?"', r'href="\1.html\2"', contenu)
@@ -200,12 +178,13 @@ def verifier_liens():
 
 
 def main():
-    pages = [lire(f) for f in sorted(DOCS.rglob("*.md"), key=rang)] + [page_comparer()]
+    pages = [lire(f) for f in DOCS.rglob("*.md")]
     for ancien in SITE.rglob("*.html"):
         ancien.unlink()
     lettres, signes = tableaux(KHASSIDA, SITE)
+    blocs = {"pages": liste_pages(pages), "comparer": comparer(), "lettres": lettres, "signes": signes}
     for page in pages:
-        fabriquer(page, pages, lettres, signes)
+        fabriquer(page, blocs)
     shutil.copytree(DOCS / "images", SITE / "images", dirs_exist_ok=True)
     shutil.copytree(RACINE / "api", SITE / "api", dirs_exist_ok=True)
     shutil.copy(RACINE / "outils" / "style.css", SITE / "style.css")

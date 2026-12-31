@@ -1,11 +1,6 @@
----
-titre: J<numéro> : <sujet>
-statut: en cours
-date: AAAA-MM-JJ
-resume: Une phrase, avec le résultat mesuré.
----
-
 # J<numéro> : <sujet>
+
+**État : en cours** · AAAA-MM-JJ
 
 Une ou deux phrases : ce que ce jalon permet maintenant.
 

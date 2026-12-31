@@ -1,11 +1,6 @@
----
-titre: J2 : Texte de l'imprimé
-statut: fait, à relire
-date: 2026-12-31
-resume: 304 demi-vers en brouillon, 5 671 lettres identifiées avec leur position, sans lecture automatique.
----
-
 # J2 : Texte de l'imprimé
+
+**État : fait, à relire** · 2026-12-31
 
 La khassida existe maintenant en texte Unicode. Elle est en `BROUILLON` : personne de compétent ne l'a relue. On la lit sous les images, dans [Comparer](../comparer.md), sur un ordinateur qui a les PDF. Le brouillon n'est pas publié.
 

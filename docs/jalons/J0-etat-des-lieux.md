@@ -1,11 +1,6 @@
----
-titre: J0 : État des lieux et documentation
-statut: fait
-date: 2026-12-31
-resume: Les deux PDF décrits, l'essai précédent relu, la documentation en place.
----
-
 # J0 : État des lieux et documentation
+
+**État : fait** · 2026-12-31
 
 Le projet existe, séparé de Thiant, avec une documentation organisée comme celle de Tanzil.
 

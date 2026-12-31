@@ -4,7 +4,12 @@ Un jalon est une étape finie, avec sa preuve. Chacun a sa page : ce qui a été
 
 ## Documentés
 
-<!-- jalons -->
+| Jalon | État | Résultat |
+|---|---|---|
+| [J0 : État des lieux et documentation](J0-etat-des-lieux.md) | fait | Les deux PDF décrits, l'essai précédent relu, la documentation en place. |
+| [J1 : Correspondance des lignes](J1-correspondance-des-lignes.md) | fait, à relire | 152 beuyits des deux côtés, 304 demi-vers reliés sans lecture automatique. |
+| [J2 : Texte de l'imprimé](J2-texte-de-l-imprime.md) | fait, à relire | 304 demi-vers en brouillon, 5 671 lettres identifiées avec leur position, sans lecture automatique. |
+| [J8 : API ouverte](J8-api-ouverte.md) | commencé | Dépôt public, trois adresses lisibles sans clé. Aucun texte servi, car aucun n'est validé. |
 
 ## Proposés pour la suite
 
@@ -27,4 +32,4 @@ La police tirée de cette écriture vient après le J5, à partir des formes tro
 
 ## Écrire un jalon
 
-Partir du [modèle](modele.md).
+Partir du [modèle](modele.md), puis ajouter une ligne au premier tableau.

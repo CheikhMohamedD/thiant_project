@@ -4,6 +4,8 @@ Une lettre arabe change de forme selon sa place dans le mot. Ce tableau montre c
 
 Les images viennent du PDF imprimé. Un clic ouvre le vers dans [Comparer](comparer.md), où l'on voit le même mot calligraphié. Sans ce PDF, il reste le nom et le son de chaque caractère.
 
+Le tableau se fabrique avec le site. Sur GitHub, voir [alphabet.csv](https://github.com/CheikhMohamedD/thiant_project/blob/main/donnees/alphabet.csv).
+
 ## Les lettres
 
 « Seul » veut dire : attachée à aucune voisine. Un tiret veut dire que cette forme n'apparaît pas dans cette khassida.

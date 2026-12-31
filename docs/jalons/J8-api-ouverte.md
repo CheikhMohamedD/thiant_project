@@ -1,11 +1,6 @@
----
-titre: J8 : API ouverte
-statut: commencé
-date: 2026-12-31
-resume: Dépôt public, trois adresses lisibles sans clé. Aucun texte servi, car aucun n'est validé.
----
-
 # J8 : API ouverte
+
+**État : commencé** · 2026-12-31
 
 Une application peut déjà lire la liste des khassidas, la place de chaque vers et l'alphabet. Le texte s'ajoutera de lui-même le jour où il sera validé.
 

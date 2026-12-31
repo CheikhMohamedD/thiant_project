@@ -4,7 +4,7 @@ Ce projet transcrit les khassidas à partir de PDF calligraphiés, qui sont des 
 
 ## Où en est le projet
 
-<!-- jalons -->
+Une première khassida de 152 beuyits est reliée entre deux PDF. Son texte existe en brouillon et attend d'être relu. Le détail est dans les [jalons](jalons/index.md).
 
 ## Ce que le texte doit garantir
 

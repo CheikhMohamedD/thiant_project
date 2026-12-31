@@ -1,11 +1,6 @@
----
-titre: J1 : Correspondance des lignes
-statut: fait, à relire
-date: 2026-12-31
-resume: 152 beuyits des deux côtés, 304 demi-vers reliés sans lecture automatique.
----
-
 # J1 : Correspondance des lignes
+
+**État : fait, à relire** · 2026-12-31
 
 Chaque demi-vers de la calligraphie est relié au même demi-vers de l'imprimé. On peut les voir côte à côte dans [Comparer](../comparer.md).
 
