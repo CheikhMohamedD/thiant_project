@@ -10,7 +10,7 @@ import csv
 import json
 import sys
 import unicodedata
-from collections import Counter, defaultdict
+from collections import Counter
 
 from pdfminer.pdfdevice import PDFTextDevice
 from pdfminer.pdfinterp import PDFPageInterpreter, PDFResourceManager
@@ -158,7 +158,6 @@ def fiche_lettre(texte, lettre, caractere, forme, signes):
 def ecrire(lettres, inconnus):
     """Texte et lettres d'un demi-vers. L'arabe se lit de droite à gauche : on part de la fin."""
     ordre = list(reversed(lettres))
-    pleines = [l for l in ordre if l["taille"] > 20]
     texte, detail, precedente = "", [], None
     for rang, lettre in enumerate(ordre):
         points = " ".join(s[0] for s in lettre["signes"] if s[0] in POINTS)

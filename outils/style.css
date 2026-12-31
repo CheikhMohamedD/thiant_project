@@ -80,7 +80,8 @@ td img { display: block; height: 64px; width: auto; max-width: none; }
 .moities img { display: block; width: 100%; height: auto; }
 .moities .i { padding: 0 4%; background: #fff; }
 .moities .arabe { margin: 4px 0 0; padding: 0 4%; font-size: 23px; line-height: 1.9; color: #14503c; }
-main p > img { max-width: 100%; height: auto; }
+main > img { display: block; margin: 12px 0; }
+main > img, main p > img { max-width: 100%; height: auto; }
 .note { direction: ltr; margin: 6px 0 0; font-size: 13px; color: #8a4b08; }
 
 @media (max-width: 760px) {
