@@ -1,0 +1,4 @@
+Markdown==3.11.5
+numpy==2.6.0
+pdfminer.six==20260107
+pillow==13.0.0

@@ -1,0 +1,32 @@
+# La même commande qu'en local. Les PDF ne sont pas dans le dépôt : le texte et les images ne sont pas contrôlés ici.
+name: Vérifications
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verifications-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  controler:
+    name: Essais, API, site et dépôt
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.15'
+          cache: pip
+      - name: Dépendances
+        run: pip install -r requirements.txt
+      - name: Vérifications
+        run: python outils/controler.py

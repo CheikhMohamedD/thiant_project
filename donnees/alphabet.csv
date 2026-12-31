@@ -1,0 +1,48 @@
+type,caractere,nom,son,calligraphie
+lettre,ا,alif,a long ou support de voyelle,
+lettre,ب,ba,b,
+lettre,ت,ta,t,
+lettre,ث,tha,th anglais de « think »,
+lettre,ج,jim,dj,
+lettre,ح,ha,h soufflé du fond de la gorge,
+lettre,خ,kha,j espagnol de « jota »,
+lettre,د,dal,d,trait brisé
+lettre,ذ,dhal,th anglais de « this »,trait brisé avec un point
+lettre,ر,ra,r roulé,
+lettre,ز,zay,z,
+lettre,س,sin,s,
+lettre,ش,chin,ch,
+lettre,ص,sad,s appuyé,
+lettre,ض,dad,d appuyé,
+lettre,ط,ta,t appuyé,hampe soudée à la boucle
+lettre,ظ,dha,th de « this » appuyé,
+lettre,ع,ayn,son serré de la gorge,
+lettre,غ,ghayn,r français,
+lettre,ف,fa,f,un point dessous
+lettre,ق,qaf,k du fond de la gorge,"un seul point dessus, aucun à la fin"
+lettre,ك,kaf,k,couché
+lettre,ل,lam,l,
+lettre,م,mim,m,
+lettre,ن,noun,n,
+lettre,ں,noun final sans point,n,
+lettre,ه,ha,h léger,
+lettre,ة,ta marbouta,"t, ou muet à l'arrêt",
+lettre,و,waw,w ou ou long,
+lettre,ي,ya,y ou i long,
+lettre,ى,ya sans points,"a long, y ou i long selon le mot",
+lettre,ے,ya final couché,i long,"couché sous le mot"
+lettre,ء,hamza,coup de gorge,
+signe,َ,fatha,a,
+signe,ِ,kasra,i,
+signe,ُ,damma,ou,"petit crochet ouvert, sans boucle"
+signe,ً,fathatan,an,
+signe,ٍ,kasratan,in,
+signe,ٌ,dammatan,oun,
+signe,ّ,chadda,consonne doublée,
+signe,ْ,soukoun,pas de voyelle,"petit cercle, noté bien plus souvent que dans l'imprimé"
+signe,ٰ,alif suscrit,a long,
+signe,ٓ,madda,voyelle allongée,
+signe,ٔ,hamza portée au-dessus,coup de gorge,
+signe,ٕ,hamza portée au-dessous,coup de gorge,
+signe,ۥ,petit waw,ou long,
+signe,ۦ,petit ya,i long,

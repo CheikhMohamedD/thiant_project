@@ -1,0 +1,381 @@
+{
+ "statut": "A_VALIDER",
+ "caracteres": [
+  {
+   "type": "lettre",
+   "caractere": "ا",
+   "unicode": "U+0627",
+   "nom": "alif",
+   "son": "a long ou support de voyelle",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ب",
+   "unicode": "U+0628",
+   "nom": "ba",
+   "son": "b",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ت",
+   "unicode": "U+062A",
+   "nom": "ta",
+   "son": "t",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ث",
+   "unicode": "U+062B",
+   "nom": "tha",
+   "son": "th anglais de « think »",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ج",
+   "unicode": "U+062C",
+   "nom": "jim",
+   "son": "dj",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ح",
+   "unicode": "U+062D",
+   "nom": "ha",
+   "son": "h soufflé du fond de la gorge",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "خ",
+   "unicode": "U+062E",
+   "nom": "kha",
+   "son": "j espagnol de « jota »",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "د",
+   "unicode": "U+062F",
+   "nom": "dal",
+   "son": "d",
+   "calligraphie": "trait brisé"
+  },
+  {
+   "type": "lettre",
+   "caractere": "ذ",
+   "unicode": "U+0630",
+   "nom": "dhal",
+   "son": "th anglais de « this »",
+   "calligraphie": "trait brisé avec un point"
+  },
+  {
+   "type": "lettre",
+   "caractere": "ر",
+   "unicode": "U+0631",
+   "nom": "ra",
+   "son": "r roulé",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ز",
+   "unicode": "U+0632",
+   "nom": "zay",
+   "son": "z",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "س",
+   "unicode": "U+0633",
+   "nom": "sin",
+   "son": "s",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ش",
+   "unicode": "U+0634",
+   "nom": "chin",
+   "son": "ch",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ص",
+   "unicode": "U+0635",
+   "nom": "sad",
+   "son": "s appuyé",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ض",
+   "unicode": "U+0636",
+   "nom": "dad",
+   "son": "d appuyé",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ط",
+   "unicode": "U+0637",
+   "nom": "ta",
+   "son": "t appuyé",
+   "calligraphie": "hampe soudée à la boucle"
+  },
+  {
+   "type": "lettre",
+   "caractere": "ظ",
+   "unicode": "U+0638",
+   "nom": "dha",
+   "son": "th de « this » appuyé",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ع",
+   "unicode": "U+0639",
+   "nom": "ayn",
+   "son": "son serré de la gorge",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "غ",
+   "unicode": "U+063A",
+   "nom": "ghayn",
+   "son": "r français",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ف",
+   "unicode": "U+0641",
+   "nom": "fa",
+   "son": "f",
+   "calligraphie": "un point dessous"
+  },
+  {
+   "type": "lettre",
+   "caractere": "ق",
+   "unicode": "U+0642",
+   "nom": "qaf",
+   "son": "k du fond de la gorge",
+   "calligraphie": "un seul point dessus, aucun à la fin"
+  },
+  {
+   "type": "lettre",
+   "caractere": "ك",
+   "unicode": "U+0643",
+   "nom": "kaf",
+   "son": "k",
+   "calligraphie": "couché"
+  },
+  {
+   "type": "lettre",
+   "caractere": "ل",
+   "unicode": "U+0644",
+   "nom": "lam",
+   "son": "l",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "م",
+   "unicode": "U+0645",
+   "nom": "mim",
+   "son": "m",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ن",
+   "unicode": "U+0646",
+   "nom": "noun",
+   "son": "n",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ں",
+   "unicode": "U+06BA",
+   "nom": "noun final sans point",
+   "son": "n",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ه",
+   "unicode": "U+0647",
+   "nom": "ha",
+   "son": "h léger",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ة",
+   "unicode": "U+0629",
+   "nom": "ta marbouta",
+   "son": "t, ou muet à l'arrêt",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "و",
+   "unicode": "U+0648",
+   "nom": "waw",
+   "son": "w ou ou long",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ي",
+   "unicode": "U+064A",
+   "nom": "ya",
+   "son": "y ou i long",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ى",
+   "unicode": "U+0649",
+   "nom": "ya sans points",
+   "son": "a long, y ou i long selon le mot",
+   "calligraphie": null
+  },
+  {
+   "type": "lettre",
+   "caractere": "ے",
+   "unicode": "U+06D2",
+   "nom": "ya final couché",
+   "son": "i long",
+   "calligraphie": "couché sous le mot"
+  },
+  {
+   "type": "lettre",
+   "caractere": "ء",
+   "unicode": "U+0621",
+   "nom": "hamza",
+   "son": "coup de gorge",
+   "calligraphie": null
+  },
+  {
+   "type": "signe",
+   "caractere": "َ",
+   "unicode": "U+064E",
+   "nom": "fatha",
+   "son": "a",
+   "calligraphie": null
+  },
+  {
+   "type": "signe",
+   "caractere": "ِ",
+   "unicode": "U+0650",
+   "nom": "kasra",
+   "son": "i",
+   "calligraphie": null
+  },
+  {
+   "type": "signe",
+   "caractere": "ُ",
+   "unicode": "U+064F",
+   "nom": "damma",
+   "son": "ou",
+   "calligraphie": "petit crochet ouvert, sans boucle"
+  },
+  {
+   "type": "signe",
+   "caractere": "ً",
+   "unicode": "U+064B",
+   "nom": "fathatan",
+   "son": "an",
+   "calligraphie": null
+  },
+  {
+   "type": "signe",
+   "caractere": "ٍ",
+   "unicode": "U+064D",
+   "nom": "kasratan",
+   "son": "in",
+   "calligraphie": null
+  },
+  {
+   "type": "signe",
+   "caractere": "ٌ",
+   "unicode": "U+064C",
+   "nom": "dammatan",
+   "son": "oun",
+   "calligraphie": null
+  },
+  {
+   "type": "signe",
+   "caractere": "ّ",
+   "unicode": "U+0651",
+   "nom": "chadda",
+   "son": "consonne doublée",
+   "calligraphie": null
+  },
+  {
+   "type": "signe",
+   "caractere": "ْ",
+   "unicode": "U+0652",
+   "nom": "soukoun",
+   "son": "pas de voyelle",
+   "calligraphie": "petit cercle, noté bien plus souvent que dans l'imprimé"
+  },
+  {
+   "type": "signe",
+   "caractere": "ٰ",
+   "unicode": "U+0670",
+   "nom": "alif suscrit",
+   "son": "a long",
+   "calligraphie": null
+  },
+  {
+   "type": "signe",
+   "caractere": "ٓ",
+   "unicode": "U+0653",
+   "nom": "madda",
+   "son": "voyelle allongée",
+   "calligraphie": null
+  },
+  {
+   "type": "signe",
+   "caractere": "ٔ",
+   "unicode": "U+0654",
+   "nom": "hamza portée au-dessus",
+   "son": "coup de gorge",
+   "calligraphie": null
+  },
+  {
+   "type": "signe",
+   "caractere": "ٕ",
+   "unicode": "U+0655",
+   "nom": "hamza portée au-dessous",
+   "son": "coup de gorge",
+   "calligraphie": null
+  },
+  {
+   "type": "signe",
+   "caractere": "ۥ",
+   "unicode": "U+06E5",
+   "nom": "petit waw",
+   "son": "ou long",
+   "calligraphie": null
+  },
+  {
+   "type": "signe",
+   "caractere": "ۦ",
+   "unicode": "U+06E6",
+   "nom": "petit ya",
+   "son": "i long",
+   "calligraphie": null
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "khassidas": [
+  {
+   "id": "wakana-haqqan",
+   "titre": "Wakaana haqan haleyna",
+   "titre_statut": "A_VALIDER",
+   "beuyits": 152,
+   "textes": {
+    "calligraphie": "ABSENT",
+    "imprime": "BROUILLON"
+   },
+   "adresse": "khassidas/wakana-haqqan.json"
+  }
+ ]
+}

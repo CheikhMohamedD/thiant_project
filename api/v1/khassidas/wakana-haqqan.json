@@ -1,0 +1,5345 @@
+{
+ "id": "wakana-haqqan",
+ "titre": "Wakaana haqan haleyna",
+ "titre_statut": "A_VALIDER",
+ "titre_arabe": null,
+ "textes": {
+  "calligraphie": "ABSENT",
+  "imprime": "BROUILLON"
+ },
+ "validations": {},
+ "temoins": {
+  "calligraphie": {
+   "nature": "photo",
+   "pages": 32,
+   "sha256": "f64cee220122e41d645d9012658599b86b0b7e0868e09e52026f9a994120be89"
+  },
+  "imprime": {
+   "nature": "texte ArabTeX sans table Unicode",
+   "pages": 23,
+   "sha256": "5be00c8cf30591380a8219142e46dda307ae6f0c1484af28e9ffde335db9dc87"
+  }
+ },
+ "beuyits": [
+  {
+   "numero": 1,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 2,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 1,
+       "ligne": 10,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 2,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 1,
+       "ligne": 10,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 2,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 2,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 1,
+       "ligne": 11,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 2,
+       "ligne": 11
+      },
+      "imprime": {
+       "page": 1,
+       "ligne": 11,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 3,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 1,
+       "ligne": 12,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 3,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 1,
+       "ligne": 12,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 3,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 1,
+       "ligne": 13,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 3,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 1,
+       "ligne": 13,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 3,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 1,
+       "ligne": 14,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 3,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 1,
+       "ligne": 14,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 3,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 1,
+       "ligne": 15,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 3,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 1,
+       "ligne": 15,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 3,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 1,
+       "ligne": 16,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 3,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 1,
+       "ligne": 16,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 4,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 1,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 4,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 1,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 4,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 2,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 4,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 2,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 4,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 3,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 4,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 3,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 11,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 4,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 4,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 4,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 4,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 12,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 4,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 5,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 4,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 5,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 13,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 5,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 6,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 5,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 6,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 14,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 5,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 7,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 5,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 7,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 15,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 5,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 8,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 5,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 8,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 16,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 5,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 9,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 5,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 9,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 17,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 5,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 10,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 5,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 10,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 18,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 6,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 11,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 6,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 11,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 19,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 6,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 12,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 6,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 12,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 20,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 6,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 13,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 6,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 13,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 21,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 6,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 14,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 6,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 14,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 22,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 6,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 15,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 6,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 15,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 23,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 7,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 16,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 7,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 2,
+       "ligne": 16,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 24,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 7,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 1,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 7,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 1,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 25,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 7,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 2,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 7,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 2,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 26,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 7,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 3,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 7,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 3,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 27,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 7,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 4,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 7,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 4,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 28,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 8,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 5,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 8,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 5,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 29,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 8,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 6,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 8,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 6,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 30,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 8,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 7,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 8,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 7,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 31,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 8,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 8,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 8,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 8,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 8,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 9,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 8,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 9,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 33,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 9,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 10,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 9,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 10,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 34,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 9,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 11,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 9,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 11,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 35,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 9,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 12,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 9,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 12,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 36,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 9,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 13,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 9,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 13,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 37,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 9,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 14,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 9,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 14,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 38,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 10,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 15,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 10,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 15,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 39,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 10,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 16,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 10,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 3,
+       "ligne": 16,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 40,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 10,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 1,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 10,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 1,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 41,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 10,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 2,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 10,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 2,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 42,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 10,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 3,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 10,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 3,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 43,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 11,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 4,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 11,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 4,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 44,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 11,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 5,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 11,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 5,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 45,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 11,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 6,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 11,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 6,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 46,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 11,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 7,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 11,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 7,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 47,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 11,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 8,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 11,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 8,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 48,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 12,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 9,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 12,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 9,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 49,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 12,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 10,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 12,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 10,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 50,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 12,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 11,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 12,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 11,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 51,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 12,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 12,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 12,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 12,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 52,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 12,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 13,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 12,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 13,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 53,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 13,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 14,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 13,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 14,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 54,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 13,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 15,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 13,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 15,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 55,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 13,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 16,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 13,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 4,
+       "ligne": 16,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 56,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 13,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 1,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 13,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 1,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 57,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 13,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 2,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 13,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 2,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 58,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 14,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 3,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 14,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 3,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 59,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 14,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 4,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 14,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 4,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 60,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 14,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 5,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 14,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 5,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 61,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 14,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 6,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 14,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 6,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 62,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 14,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 7,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 14,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 7,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 63,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 15,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 8,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 15,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 8,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 64,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 15,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 9,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 15,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 9,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 65,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 15,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 10,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 15,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 10,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 66,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 15,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 11,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 15,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 11,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 67,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 15,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 12,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 15,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 12,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 68,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 16,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 13,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 16,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 13,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 69,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 16,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 14,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 16,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 14,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 70,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 16,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 15,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 16,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 15,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 71,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 16,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 16,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 16,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 16,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 72,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 16,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 17,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 16,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 5,
+       "ligne": 17,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 73,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 17,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 1,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 17,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 1,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 74,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 17,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 2,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 17,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 2,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 75,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 17,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 3,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 17,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 3,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 76,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 17,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 4,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 17,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 4,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 77,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 17,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 5,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 17,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 5,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 78,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 18,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 6,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 18,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 6,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 79,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 18,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 7,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 18,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 7,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 80,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 18,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 8,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 18,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 8,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 81,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 18,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 9,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 18,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 9,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 82,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 18,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 10,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 18,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 10,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 83,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 19,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 11,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 19,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 11,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 84,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 19,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 12,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 19,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 12,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 85,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 19,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 13,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 19,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 13,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 86,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 19,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 14,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 19,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 14,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 87,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 19,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 15,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 19,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 15,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 88,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 20,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 16,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 20,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 6,
+       "ligne": 16,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 89,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 20,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 1,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 20,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 1,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 90,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 20,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 2,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 20,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 2,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 91,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 20,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 3,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 20,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 3,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 92,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 20,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 4,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 20,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 4,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 93,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 21,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 5,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 21,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 5,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 94,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 21,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 6,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 21,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 6,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 95,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 21,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 7,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 21,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 7,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 96,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 21,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 8,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 21,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 8,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 97,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 21,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 9,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 21,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 9,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 98,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 22,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 10,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 22,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 10,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 99,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 22,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 11,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 22,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 11,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 100,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 22,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 12,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 22,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 12,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 101,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 22,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 13,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 22,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 13,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 102,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 22,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 14,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 22,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 14,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 103,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 23,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 15,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 23,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 15,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 104,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 23,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 16,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 23,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 7,
+       "ligne": 16,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 105,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 23,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 1,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 23,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 1,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 106,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 23,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 2,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 23,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 2,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 107,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 23,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 3,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 23,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 3,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 108,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 24,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 4,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 24,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 4,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 109,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 24,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 5,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 24,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 5,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 110,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 24,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 6,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 24,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 6,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 111,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 24,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 7,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 24,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 7,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 112,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 24,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 8,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 24,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 8,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 113,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 25,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 9,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 25,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 9,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 114,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 25,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 10,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 25,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 10,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 115,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 25,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 11,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 25,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 11,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 116,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 25,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 12,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 25,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 12,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 117,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 25,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 13,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 25,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 13,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 118,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 26,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 14,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 26,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 14,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 119,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 26,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 15,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 26,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 15,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 120,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 26,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 16,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 26,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 8,
+       "ligne": 16,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 121,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 26,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 1,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 26,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 1,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 122,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 26,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 2,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 26,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 2,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 123,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 27,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 3,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 27,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 3,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 124,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 27,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 4,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 27,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 4,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 125,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 27,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 5,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 27,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 5,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 126,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 27,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 6,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 27,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 6,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 127,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 27,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 7,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 27,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 7,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 128,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 28,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 8,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 28,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 8,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 129,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 28,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 9,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 28,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 9,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 130,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 28,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 10,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 28,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 10,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 131,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 28,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 11,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 28,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 11,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 132,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 28,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 12,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 28,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 12,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 133,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 29,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 13,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 29,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 13,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 134,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 29,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 14,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 29,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 14,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 135,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 29,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 15,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 29,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 15,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 136,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 29,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 16,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 29,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 9,
+       "ligne": 16,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 137,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 29,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 1,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 29,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 1,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 138,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 30,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 2,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 30,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 2,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 139,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 30,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 3,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 30,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 3,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 140,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 30,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 4,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 30,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 4,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 141,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 30,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 5,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 30,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 5,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 142,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 30,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 6,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 30,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 6,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 143,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 31,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 7,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 31,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 7,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 144,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 31,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 8,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 31,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 8,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 145,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 31,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 9,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 31,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 9,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 146,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 31,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 10,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 31,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 10,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 147,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 31,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 11,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 31,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 11,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 148,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 32,
+       "ligne": 1
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 12,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 32,
+       "ligne": 2
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 12,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 149,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 32,
+       "ligne": 3
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 13,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 32,
+       "ligne": 4
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 13,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 150,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 32,
+       "ligne": 5
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 14,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 32,
+       "ligne": 6
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 14,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 151,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 32,
+       "ligne": 7
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 15,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 32,
+       "ligne": 8
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 15,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  },
+  {
+   "numero": 152,
+   "hemistiches": [
+    {
+     "numero": 1,
+     "sources": {
+      "calligraphie": {
+       "page": 32,
+       "ligne": 9
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 16,
+       "cote": "droite"
+      }
+     },
+     "textes": {}
+    },
+    {
+     "numero": 2,
+     "sources": {
+      "calligraphie": {
+       "page": 32,
+       "ligne": 10
+      },
+      "imprime": {
+       "page": 10,
+       "ligne": 16,
+       "cote": "gauche"
+      }
+     },
+     "textes": {}
+    }
+   ]
+  }
+ ]
+}

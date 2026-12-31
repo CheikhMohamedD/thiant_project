@@ -1,0 +1,26 @@
+name: Signaler une erreur
+description: Un vers mal relié, une lettre mal décrite, un outil qui échoue
+labels: [erreur]
+body:
+  - type: input
+    id: reference
+    attributes:
+      label: Où ?
+      description: La référence du vers ou la page de la documentation
+      placeholder: wakana-haqqan:13:1
+    validations:
+      required: true
+  - type: textarea
+    id: constat
+    attributes:
+      label: Qu'est-ce qui ne va pas ?
+      description: Ce que tu vois, et ce que tu attendais. Quelques lettres suffisent, pas le vers entier.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Comment le sais-tu ?
+      description: Le PDF et sa page, un livre, ou une personne qui l'a lu. Une correction demande une source.
+    validations:
+      required: true

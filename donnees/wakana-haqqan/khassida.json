@@ -1,0 +1,36 @@
+{
+  "id": "wakana-haqqan",
+  "titre": "Wakaana haqan haleyna",
+  "titre_statut": "A_VALIDER",
+  "titre_arabe": null,
+  "beuyits": 152,
+  "hemistiches_par_beuyit": 2,
+  "textes": { "calligraphie": "ABSENT", "imprime": "BROUILLON" },
+  "acrostiche_statut": "A_VALIDER",
+  "acrostiche": [
+    { "beuyits": [1, 26], "lettres": "وكااانحققاعلينانصرالمومنين" },
+    { "beuyits": [27, 50], "lettres": "وكانحققاعلينانصرالمومنين" },
+    { "beuyits": [51, 74], "lettres": "وكانحققاعلينانصرالمومنين" },
+    { "beuyits": [75, 89], "lettres": "فاستجابلهمرببهم" },
+    { "beuyits": [90, 104], "lettres": "فاستجابلهمرببهم" },
+    { "beuyits": [105, 152], "lettres": "فلاتعلمنفسمااخفيلهممنقررهتاعينجزاءبماكانوايعملون" }
+  ],
+  "temoins": {
+    "calligraphie": {
+      "fichier": "sources/wakana-haqqan-calligraphie.pdf",
+      "sha256": "f64cee220122e41d645d9012658599b86b0b7e0868e09e52026f9a994120be89",
+      "pages": 32,
+      "nature": "photo",
+      "premier_vers": { "page": 2, "ligne": 8, "y_min": 0.65 },
+      "dernier_vers": { "page": 32, "ligne": 10, "y_max": 0.92 }
+    },
+    "imprime": {
+      "fichier": "sources/wakana-haqqan-imprime.pdf",
+      "sha256": "5be00c8cf30591380a8219142e46dda307ae6f0c1484af28e9ffde335db9dc87",
+      "pages": 23,
+      "nature": "texte ArabTeX sans table Unicode",
+      "premier_vers": { "page": 1, "ligne": 10, "y_min": 0.56 },
+      "dernier_vers": { "page": 10, "ligne": 16, "y_max": 0.9 }
+    }
+  }
+}

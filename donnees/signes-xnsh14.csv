@@ -1,0 +1,113 @@
+code,role,corps,forme
+6,trait,,
+7,trait,,
+9,points,1 dessus,
+10,points,2 dessous,
+11,voyelle,fatha ou kasra,
+12,voyelle,damma,
+13,voyelle,hamza,
+14,voyelle,madda,
+15,voyelle,chadda,
+16,points,2 dessus,
+17,points,3 dessus,
+19,voyelle,fathatan ou kasratan,
+20,voyelle,dammatan,
+21,voyelle,soukoun,
+23,voyelle,alif suscrit,
+25,lettre,dent,milieu
+26,lettre,dent,debut
+28,lettre,dent,milieu
+29,lettre,dent,debut
+30,lettre,dent,milieu
+39,vide,,
+46,points,1 dessous,
+60,lettre,lam,milieu
+64,lettre,alif,seul
+65,lettre,alif,fin
+66,lettre,lam-alif,seul
+67,lettre,lam-alif,fin
+68,lettre,dent,milieu
+69,lettre,dent,debut
+71,lettre,dent,debut
+72,lettre,dent,seul
+73,lettre,dent,fin
+74,lettre,dent,milieu
+75,lettre,dent,debut
+80,lettre,ra,seul
+81,lettre,ra,fin
+88,lettre,dal,seul
+89,lettre,dal,fin
+90,lettre,hamza,seul
+103,lettre,ha,debut
+104,lettre,ha,seul
+105,lettre,ha,fin
+106,lettre,ha,milieu
+107,lettre,ha,debut
+108,lettre,ha,fin
+109,lettre,ha,milieu
+128,lettre,sin,seul
+129,lettre,sin,fin
+130,lettre,sin,milieu
+131,lettre,sin,debut
+132,lettre,sin,milieu
+133,lettre,sin,debut
+134,lettre,qaf,seul
+135,lettre,qaf,fin
+144,lettre,sad,seul
+145,lettre,sad,fin
+146,lettre,sad,milieu
+147,lettre,sad,debut
+148,lettre,sad,milieu
+149,lettre,sad,debut
+161,lettre,ta,fin
+162,lettre,ta,milieu
+163,lettre,ta,debut
+168,lettre,ayn,seul
+169,lettre,ayn,fin
+170,lettre,ayn,milieu
+171,lettre,ayn,debut
+172,lettre,fa,seul
+174,lettre,fa,milieu
+175,lettre,fa,debut
+186,lettre,kaf,milieu
+187,lettre,kaf,debut
+188,lettre,kaf,seul
+189,lettre,kaf,fin
+190,lettre,kaf,milieu
+191,lettre,kaf,debut
+200,lettre,lam,seul
+201,lettre,lam,fin
+202,lettre,lam,milieu
+203,lettre,lam,debut
+204,lettre,lam,debut
+205,lettre,lam,debut
+206,lettre,lam,milieu
+207,lettre,lam,debut
+208,lettre,mim,seul
+209,lettre,mim,fin
+210,lettre,mim,milieu
+211,lettre,mim,debut
+212,lettre,mim,milieu
+213,lettre,mim,fin
+214,lettre,mim,milieu
+215,lettre,mim,debut
+220,lettre,mim,milieu
+222,lettre,dent,milieu
+223,lettre,dent,debut
+224,lettre,noun,seul
+225,lettre,noun,fin
+229,lettre,dent,milieu
+230,lettre,dent,milieu
+231,lettre,dent,debut
+232,lettre,he,seul
+233,lettre,he,fin
+234,lettre,he,milieu
+235,lettre,he,debut
+238,lettre,he,milieu
+240,lettre,waw,seul
+241,lettre,waw,fin
+248,lettre,ya,seul
+249,lettre,ya,fin
+250,lettre,ya,fin
+254,lettre,ya couche,seul
+255,lettre,ya couche,fin

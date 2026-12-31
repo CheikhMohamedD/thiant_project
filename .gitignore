@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.DS_Store
+
+# Clés et réglages personnels
+.env
+.claude/settings.local.json
+
+# Les PDF appartiennent à leurs auteurs : on garde leur empreinte, pas le fichier
+sources/*.pdf
+
+# Texte non validé : il reste sur l'ordinateur. Voir docs/licence.md
+donnees/*/imprime.txt
+donnees/*/imprime-lettres.csv
+donnees/*/calligraphie.txt
+
+# Tout ce qui se refabrique avec outils/, images des PDF comprises
+site/
+.pages/
