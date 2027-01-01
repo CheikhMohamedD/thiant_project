@@ -1,0 +1,11 @@
+# Qui relit quoi avant la fusion dans main.
+# Ce qui touche au texte publié, à l'API, aux règles ou à la sécurité attend la relecture du mainteneur.
+
+/donnees/            @CheikhMohamedD
+/api/                @CheikhMohamedD
+/outils/api.py       @CheikhMohamedD
+/outils/depot.py     @CheikhMohamedD
+/.github/            @CheikhMohamedD
+/CLAUDE.md           @CheikhMohamedD
+/SECURITY.md         @CheikhMohamedD
+/LICENSE             @CheikhMohamedD

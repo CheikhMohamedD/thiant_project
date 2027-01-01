@@ -8,6 +8,7 @@ Pour relire un texte ou retrouver une source, voir plutôt [docs/contribuer.md](
 2. Une branche : `feat/J<n>-<sujet>`, `fix/<sujet>` ou `docs/<sujet>`.
 3. `.venv/bin/python outils/controler.py`. GitHub lance la même commande.
 4. Une pull request vers `main`, avec ce qui a été mesuré et ce qui n'a pas été vérifié.
+   `main` est protégée : rien n'y entre sans pull request, sans la vérification « Essais, API, site et dépôt » et sans relecture. La fusion se fait en « squash » : le titre de la pull request devient le commit.
 5. À la fin d'un jalon, sa page dans `docs/jalons/`, depuis le [modèle](docs/jalons/modele.md).
 
 Commits et pull requests en anglais, au format [Conventional Commits](https://www.conventionalcommits.org/fr) : `feat(J3): …`. Documentation en français.
@@ -19,6 +20,8 @@ Commits et pull requests en anglais, au format [Conventional Commits](https://ww
 - Une clé ou une adresse personnelle.
 
 `outils/depot.py` refuse ces trois cas quand il les reconnaît. Il ne reconnaît pas tout : relire son diff.
+
+Un problème de sécurité se signale en privé, jamais dans une issue : voir [SECURITY.md](SECURITY.md).
 
 ## Avec une IA
 
