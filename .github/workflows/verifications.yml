@@ -1,4 +1,4 @@
-# La même commande qu'en local. Les PDF ne sont pas dans le dépôt : le texte et les images ne sont pas contrôlés ici.
+# La même commande qu'en local. Les actions sont épinglées par SHA : Dependabot les met à jour chaque mois. Les PDF ne sont pas dans le dépôt : le texte et les images ne sont pas contrôlés ici.
 name: Vérifications
 
 on:
@@ -21,8 +21,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.15'
           cache: pip
