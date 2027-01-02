@@ -27,6 +27,6 @@ La branche `main`. Les versions étiquetées (`v1.0.0`…) viendront avec la pre
 
 - Détection des secrets, et refus d'un envoi qui en contient.
 - Alertes et correctifs Dependabot, analyse CodeQL pour Python et les workflows.
-- `main` protégée : pull request, relecture et vérifications obligatoires, ni force-push ni suppression.
+- `main` protégée : pull request et vérifications obligatoires, ni force-push ni suppression.
 - Étiquettes `v*` posées par les mainteneurs, jamais déplacées ni supprimées.
 - `outils/depot.py` refuse un PDF, une image, une adresse e-mail ou une clé quand il les reconnaît. Il ne reconnaît pas tout : relire son diff.
