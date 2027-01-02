@@ -4,7 +4,7 @@ Ce projet transcrit les khassidas à partir de PDF calligraphiés, qui sont des 
 
 ## Où en est le projet
 
-Une première khassida de 152 beuyits est reliée entre deux PDF. Son texte existe en brouillon et attend d'être relu. Le détail est dans les [jalons](jalons/index.md).
+Deux khassidas, de 152 et 58 beuyits, sont reliées chacune entre une calligraphie et un imprimé. Leur texte existe en brouillon et attend d'être relu. Le détail est dans les [jalons](jalons/index.md).
 
 ## Ce que le texte doit garantir
 
@@ -18,8 +18,10 @@ Une première khassida de 152 beuyits est reliée entre deux PDF. Son texte exis
 
 - [Le projet](projet.md) : pourquoi, et avec quelle méthode
 - [Comparer les deux écritures](comparer.md) : la première khassida, vers par vers
+- [Comparer Tuhfatou](comparer-tuhfatou.md) : la deuxième, vers par vers
 - [Tableau des caractères](caracteres.md) : chaque lettre au début, au milieu, à la fin et seule
 - [Calligraphie numérique](calligraphie-numerique.md) : la page reconstruite, trait par trait
+- [Écrire avec la calligraphie](ecrire.md) : taper au clavier dans l'écriture du livret, premier essai
 - [Quels PDF sait-on lire ?](lire-un-pdf.md) : ce qui marche, et le chemin vers tous les autres
 - [API ouverte](api.md) : lire les données depuis une application
 - [Lettres et signes](lettres.md) : lire la calligraphie quand on connaît l'arabe imprimé

@@ -14,16 +14,18 @@ Un PDF à la fois. Lire d'abord `khassida-textes`.
 
    | Ce que l'on voit | Famille | Chemin |
    |---|---|---|
-   | Polices avec table Unicode (`uni yes`) | texte | Extraire, puis contrôler devant l'image |
+   | Polices avec table Unicode (`uni yes`) | texte | `outils/texte_unicode.py`, puis contrôler devant l'image |
    | Polices sans table Unicode | composé | Une table des signes, comme `donnees/signes-xnsh14.csv` |
    | Aucune police, une image par page | photo | Relier à une copie composée, sinon lecture d'image |
+   | Des photos d'un livret | livret | Coins du cadre dans la fiche, `outils/redresser.py`, puis comme une photo |
 
 3. **Écrire la fiche** `donnees/<id>/khassida.json` : témoins, empreintes, premier et dernier vers. Voir `docs/metadonnees.md`. Tous les textes commencent à `ABSENT`.
 4. **Relier** : `outils/correspondance.py <id>`. Il s'arrête si les nombres de vers diffèrent. Ne pas forcer : chercher le vers en trop ou le poème suivant.
 5. **Produire le brouillon** dans la famille trouvée. Un signe inconnu donne `⟨?⟩`.
-6. **Contrôler** : `outils/verifier.py <id> --image`, puis chaque désaccord devant l'image.
+6. **Contrôler** : `outils/verifier.py <id> --image`, puis chaque désaccord devant l'image. Ajouter à la fiche `acrostiche` ou `metre` si le poème le permet. Comparer ensuite les deux copies demi-vers par demi-vers, et noter les différences dans `variantes.csv`.
 7. **Mesurer et écrire** : une ligne dans `docs/lire-un-pdf.md`, un jalon depuis `docs/jalons/modele.md`, avec « Pas vérifié ».
-8. **Finir** par `outils/controler.py`, puis une PR.
+8. **Police, si demandée** : noter les coupures et les lettres d'un beuyit dans `donnees/<id>/essais/decoupe-<n>.json`, puis `outils/police.py <id>`, qui réunit tous les beuyits découpés. `outils/formes.py` dit quel beuyit découper ensuite. Tout reste local. Voir les jalons J12 et J13.
+9. **Finir** par `outils/controler.py`, puis une PR.
 
 ## Règles
 

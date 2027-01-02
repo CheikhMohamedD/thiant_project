@@ -10,8 +10,9 @@ Les khassidas circulent surtout en images : on ne peut ni y chercher un mot, ni 
 
 | | État |
 |---|---|
-| Première khassida | 152 beuyits reliés entre un PDF calligraphié et un PDF imprimé |
-| Son texte | décodé de l'imprimé, en **brouillon**. Personne de compétent ne l'a relu, il n'est donc pas publié |
+| `wakana-haqqan` | 152 beuyits reliés entre un PDF calligraphié et un PDF imprimé |
+| `tuhfatou` | 58 beuyits reliés entre les photos d'un livret calligraphié et un PDF imprimé |
+| Leur texte | tiré de l'imprimé, en **brouillon**. Personne de compétent ne l'a relu, il n'est donc pas publié |
 | Les autres PDF | voir [Quels PDF sait-on lire ?](docs/lire-un-pdf.md) |
 
 La suite est dans les [jalons](docs/jalons/index.md) et les [tâches](https://github.com/CheikhMohamedD/thiant_project/issues).
@@ -29,7 +30,7 @@ open site/index.html
 
 `controler.py` lance les essais, vérifie l'API et fabrique le site de la documentation.
 
-Les PDF ne sont pas fournis, car leurs droits ne sont pas établis. Avec les mêmes PDF dans `sources/`, et Poppler installé (`brew install poppler potrace`), la commande refait aussi le texte, les images et leurs contrôles.
+Les PDF et les photos ne sont pas fournis, car leurs droits ne sont pas établis. Avec les mêmes fichiers dans `sources/`, et Poppler installé (`brew install poppler potrace harfbuzz`), la commande refait aussi le texte, les images et leurs contrôles.
 
 ## Lire les données depuis une application
 

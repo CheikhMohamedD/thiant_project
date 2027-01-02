@@ -13,22 +13,23 @@ import sys
 import markdown
 from PIL import Image
 
+import essai
 from caracteres import tableaux
 from correspondance import RACINE
 from verifier import lire_texte
 
 NOM = "ThiAnt Project"
 DOCS, SITE = RACINE / "docs", RACINE / "site"
-KHASSIDA = "wakana-haqqan"
+KHASSIDA = "wakana-haqqan"  # celle dont les lettres ont été étudiées
 
 # La colonne de gauche. Les autres pages se trouvent par « Toutes les pages ».
 MENU = {
     "Navigation": [("index", "Accueil"), ("projet", "Le projet"), ("jalons/index", "Jalons"),
                    ("mises-a-jour", "Mises à jour"), ("ressources", "Ressources"),
                    ("contribuer", "Contribuer"), ("pages", "Toutes les pages")],
-    "Khassidas": [("comparer", "Comparer"), ("types-de-texte", "Types de texte"),
+    "Khassidas": [("comparer", "Comparer"), ("comparer-tuhfatou", "Comparer Tuhfatou"), ("types-de-texte", "Types de texte"),
                   ("caracteres", "Tableau des caractères"), ("lettres", "Lettres et signes"),
-                  ("calligraphie-numerique", "Calligraphie numérique"), ("telechargement", "Téléchargement"),
+                  ("calligraphie-numerique", "Calligraphie numérique"), ("ecrire", "Écrire avec la calligraphie"), ("telechargement", "Téléchargement"),
                   ("lire-un-pdf", "Quels PDF sait-on lire ?"),
                   ("api", "API ouverte"),
                   ("licence", "Licence et sources"), ("lien-thiant", "Lien avec Thiant")],
@@ -96,14 +97,14 @@ def image_locale(trouve):
     return "–"
 
 
-def comparer():
+def comparer(khassida):
     """Les images et le brouillon côte à côte, ou seulement la place des vers sans les PDF."""
-    dossier = RACINE / "donnees" / KHASSIDA
+    dossier = RACINE / "donnees" / khassida
     vers = list(csv.DictReader(open(dossier / "correspondance.csv")))
-    if not (SITE / "vignettes" / KHASSIDA).exists() or not (dossier / "imprime.txt").exists():
+    if not (SITE / "vignettes" / khassida).exists() or not (dossier / "imprime.txt").exists():
         return places(vers)
     texte = lire_texte(dossier)
-    notes = {(v["beuyit"], v["hemistiche"]): "Un mot diffère entre les deux." for v in csv.DictReader(open(dossier / "variantes.csv"))}
+    notes = {(v["beuyit"], v["hemistiche"]): f"Différence, mot {v['mot']} : {v['constat']}." for v in csv.DictReader(open(dossier / "variantes.csv"))}
     notes |= {(r["beuyit"], r["hemistiche"]): r["constat"] for r in csv.DictReader(open(dossier / "imprime-remarques.csv"))}
 
     premiers, blocs = {}, []
@@ -114,7 +115,7 @@ def comparer():
         for v, rang in ((un, "premier"), (deux, "second")):
             images = ""
             for suffixe, ecriture in (("c", "calligraphie"), ("i", "imprimé")):
-                chemin = f"vignettes/{KHASSIDA}/{int(n):03d}-{v['hemistiche']}-{suffixe}.webp"
+                chemin = f"vignettes/{khassida}/{int(n):03d}-{v['hemistiche']}-{suffixe}.webp"
                 l, h = Image.open(SITE / chemin).size
                 images += (f'<img class="{suffixe}" src="{chemin}" width="{l}" height="{h}" loading="lazy" '
                            f'alt="Beuyit {n}, {rang} demi-vers, {ecriture}">')
@@ -140,6 +141,7 @@ def fabriquer(page, blocs):
     contenu = page["contenu"]
     for marque, bloc in blocs.items():
         contenu = contenu.replace(f"<!-- {marque} -->", bloc)
+    contenu = re.sub(r"<!-- essai (\S+) -->", lambda m: essai.bloc(m[1]), contenu)
     contenu = re.sub(r"<!-- image (\S+) : (.*?) -->", image_locale, contenu)
     contenu = re.sub(r'href="(?!https?:)([^"#]+)\.md(#[^"]*)?"', r'href="\1.html\2"', contenu)
     contenu = re.sub(r"<table[^>]*>", r'<div class="defile">\g<0>', contenu).replace("</table>", "</table></div>")
@@ -182,7 +184,8 @@ def main():
     for ancien in SITE.rglob("*.html"):
         ancien.unlink()
     lettres, signes = tableaux(KHASSIDA, SITE)
-    blocs = {"pages": liste_pages(pages), "comparer": comparer(), "lettres": lettres, "signes": signes}
+    blocs = {"pages": liste_pages(pages), "lettres": lettres, "signes": signes}
+    blocs |= {f"comparer {f.parent.name}": comparer(f.parent.name) for f in (RACINE / "donnees").glob("*/khassida.json")}
     for page in pages:
         fabriquer(page, blocs)
     shutil.copytree(DOCS / "images", SITE / "images", dirs_exist_ok=True)

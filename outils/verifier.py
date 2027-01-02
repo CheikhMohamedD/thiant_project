@@ -2,6 +2,8 @@
 
     .venv/bin/python outils/verifier.py wakana-haqqan            contrôles sur le texte
     .venv/bin/python outils/verifier.py wakana-haqqan --image    second avis sur les images (macOS)
+
+La fiche dit quels contrôles ce poème permet : « acrostiche », ou « metre » avec la rime.
 """
 import csv
 import json
@@ -13,6 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 from difflib import SequenceMatcher
 
 from correspondance import RACINE
+from prosodie import METRES, rime, scander
 
 LETTRES = set("ءآأؤإئابةتثجحخدذرزسشصضطظعغفقكلمنهوىي\u06ba\u06d2")
 SIGNES = set("\u064b\u064c\u064d\u064e\u064f\u0650\u0651\u0652\u0654\u0670\u06e5\u06e6")
@@ -65,6 +68,20 @@ def controler_acrostiche(dossier, texte):
         premieres = "".join(lettres_de(texte[b, 1])[0] for b in range(debut, fin + 1))
         exiger(premieres == phrase["lettres"], f"acrostiche des beuyits {debut} à {fin} : {premieres}")
     print(f"Acrostiche : {len(phrases)} phrases, beuyits 1 à {phrases[-1]['beuyits'][1]}")
+
+
+def controler_rimes(texte):
+    """Dans ces poèmes, les deux moitiés d'un beuyit riment entre elles."""
+    beuyits = sorted({b for b, _ in texte})
+    fausses = [b for b in beuyits if rime(texte[b, 1]) != rime(texte[b, 2])]
+    exiger(not fausses, f"rime différente aux beuyits {fausses}")
+    print(f"Rime : {len(beuyits)} beuyits, les deux moitiés riment")
+
+
+def controler_metre(texte, nom):
+    faux = {cle: scander(vers) for cle, vers in texte.items() if not METRES[nom].fullmatch(scander(vers))}
+    exiger(not faux, f"{len(faux)} demi-vers hors du mètre {nom} : {faux}")
+    print(f"Mètre {nom} : {len(texte)} demi-vers")
 
 
 def controler_positions(dossier, texte):
@@ -123,8 +140,14 @@ def second_avis(dossier, texte):
 if __name__ == "__main__":
     arguments = [a for a in sys.argv[1:] if not a.startswith("--")]
     dossier = RACINE / "donnees" / (arguments[0] if arguments else "wakana-haqqan")
+    fiche = json.loads((dossier / "khassida.json").read_text())
     texte = controler_texte(dossier)
-    controler_positions(dossier, texte)
-    controler_acrostiche(dossier, texte)
+    if (dossier / "imprime-lettres.csv").exists():  # un PDF avec sa table Unicode ne dit pas la forme dessinée
+        controler_positions(dossier, texte)
+    if "acrostiche" in fiche:
+        controler_acrostiche(dossier, texte)
+    if "metre" in fiche:
+        controler_rimes(texte)
+        controler_metre(texte, fiche["metre"])
     if "--image" in sys.argv:
         second_avis(dossier, texte)

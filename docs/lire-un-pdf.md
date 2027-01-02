@@ -11,12 +11,16 @@ pdfimages -list fichier.pdf
 
 | Ce que l'on voit | Famille | Sait-on la lire ? |
 |---|---|---|
-| Des polices, avec `uni yes` | Texte | **Pas essayé.** Le texte s'extrait, il reste à le contrôler devant l'image |
+| Des polices, avec `uni yes` | Texte | **Oui, 1 PDF sur 1.** Le texte se lit signe par signe, puis se contrôle devant l'image |
 | Des polices, avec `uni no` | Composé sans table | **Oui, 1 PDF sur 1.** Chaque nouvelle police demande sa table des signes |
-| Une image par page, et une copie composée du même poème existe | Photo avec copie | **En partie.** Les vers sont reliés, 1 PDF sur 1. Le texte reste à corriger devant l'image |
+| Une image par page, et une copie composée du même poème existe | Photo avec copie | **En partie.** Les vers sont reliés, 2 sources sur 2 : un PDF d'images et des photos de livret. Le texte reste à corriger devant l'image |
 | Une image par page, sans copie | Photo seule | **Non.** Le dernier essai lisait mal 55,9 % des caractères |
 
-Le détail des essais est dans les jalons [J0](jalons/J0-etat-des-lieux.md), [J1](jalons/J1-correspondance-des-lignes.md) et [J2](jalons/J2-texte-de-l-imprime.md).
+Le détail des essais est dans les jalons [J0](jalons/J0-etat-des-lieux.md), [J1](jalons/J1-correspondance-des-lignes.md), [J2](jalons/J2-texte-de-l-imprime.md) et [J11](jalons/J11-tuhfatou.md).
+
+## Photographier un livret
+
+Des photos de téléphone suffisent si le **cadre imprimé autour de la page** est entier : c'est lui que l'outil suit pour remettre la page à plat. Une page par photo, sans doigt sur le cadre, avec l'image d'origine plutôt qu'une copie passée par une messagerie, qui la réduit.
 
 ## Le chemin vers la photo seule
 

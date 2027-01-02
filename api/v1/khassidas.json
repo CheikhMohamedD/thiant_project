@@ -1,6 +1,17 @@
 {
  "khassidas": [
   {
+   "id": "tuhfatou",
+   "titre": "Tuhfatou",
+   "titre_statut": "A_VALIDER",
+   "beuyits": 58,
+   "textes": {
+    "calligraphie": "ABSENT",
+    "imprime": "BROUILLON"
+   },
+   "adresse": "khassidas/tuhfatou.json"
+  },
+  {
    "id": "wakana-haqqan",
    "titre": "Wakaana haqan haleyna",
    "titre_statut": "A_VALIDER",
