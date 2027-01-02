@@ -1,0 +1,11 @@
+# Qui relit quoi : ce qui touche au texte publié, à l'API, aux règles ou à la sécurité.
+# Tant que le mainteneur est seul, la relecture n'est pas exigée. GitHub la lui demande quand un autre contributeur ouvre une PR.
+
+/donnees/            @CheikhMohamedD
+/api/                @CheikhMohamedD
+/outils/api.py       @CheikhMohamedD
+/outils/depot.py     @CheikhMohamedD
+/.github/            @CheikhMohamedD
+/CLAUDE.md           @CheikhMohamedD
+/SECURITY.md         @CheikhMohamedD
+/LICENSE             @CheikhMohamedD
